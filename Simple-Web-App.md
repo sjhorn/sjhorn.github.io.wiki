@@ -33,4 +33,5 @@ It also supports `'mysql'|'sqlite'|'postgres'|'mssql'` which is the selection I 
 
 Initially for testing I want to use sqlite to avoid two cloud providers.
 
+For working with the data and schema I want to use a modern UI on mac so I opted for [tableplus](https://tableplus.io). Its free for simple use (offers an upgrade for enterprise) and supports the good relational databases. 
 
