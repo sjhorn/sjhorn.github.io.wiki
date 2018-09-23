@@ -15,6 +15,8 @@ Options:
 
 I went with Javascript as it enables use on server side, web browsers, iOS (react native) and android (react native). Ruby was web server side and UI. Swift was mainly iOS althought there are some nice early moves with things like [vapor](https://github.com/vapor/vapor)
 
+I will also be following the [builderbook](https://builderbook.org) to leverage nextjs (a page paged framework for react js) and re-learn some modern techniques with javascript and the web.
+
 ## Minimal deploy into cloud environment
 
 Options:
